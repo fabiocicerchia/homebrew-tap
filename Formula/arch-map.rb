@@ -4,8 +4,8 @@ class ArchMap < Formula
 
   desc "A living C4-style container diagram from real infrastructure"
   homepage "https://github.com/fabiocicerchia/arch-map"
-  url "https://github.com/fabiocicerchia/arch-map/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "cb95b8f68307fed87a926492ee2e933b4527500e3f9ecd53034692a7fef1ebe6"
+  url "https://github.com/fabiocicerchia/arch-map/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "6ef47f4a2a2c21e9eba8c313bfc2bfda667a15d03af33e35c490aaf4513e3e88"
   license "Apache-2.0"
 
   depends_on "python@3.13"

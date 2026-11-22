@@ -4,8 +4,8 @@ class BackupVerify < Formula
 
   desc "Prove that your backups restore, on a schedule"
   homepage "https://github.com/fabiocicerchia/backup-verify"
-  url "https://github.com/fabiocicerchia/backup-verify/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "fda81e908dad3f866eacee5a7c4cb94adb111ef5088ae503a0caa6e1ce19ad36"
+  url "https://github.com/fabiocicerchia/backup-verify/archive/refs/tags/v0.5.2.tar.gz"
+  sha256 "7724a8a790f782a904d0b0a4409bb63e05067b705a2011639b22b69319e8c683"
   license "Apache-2.0"
 
   depends_on "python@3.13"

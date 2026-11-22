@@ -4,8 +4,8 @@ class CronTranslate < Formula
 
   desc "Cron expressions in human terms"
   homepage "https://github.com/fabiocicerchia/cron-translate"
-  url "https://github.com/fabiocicerchia/cron-translate/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "f96d331d374de257427641ecb2985c6d0d3063a86d579368c2ae0fea62ce7fcd"
+  url "https://github.com/fabiocicerchia/cron-translate/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "2fafb5b473c1e679f13ca80380b4633a4edddbc85c928a240da738fe397ac3f9"
   license "Apache-2.0"
 
   depends_on "python@3.13"

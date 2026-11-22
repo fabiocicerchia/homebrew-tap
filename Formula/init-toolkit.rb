@@ -2,8 +2,8 @@
 class InitToolkit < Formula
   desc "Readiness and health-check probes for init containers"
   homepage "https://github.com/fabiocicerchia/init-toolkit"
-  url "https://github.com/fabiocicerchia/init-toolkit/archive/refs/tags/v0.3.2.tar.gz"
-  sha256 "344c655aacc2f2c4d99725599ca14acd4721d5e2fce9304bddac70d11055e8ff"
+  url "https://github.com/fabiocicerchia/init-toolkit/archive/refs/tags/v0.3.3.tar.gz"
+  sha256 "e34c60e9be0e0d80d391cc3b47a5b2c4c3fdf350b160cd7fb152f7581689e58b"
   license "Apache-2.0"
 
 
